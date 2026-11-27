@@ -28,11 +28,17 @@ export const defaultUserConfig: UserConfig = {
       title: '💥 Breaking changes',
       labels: ['breaking'],
       bump: 'major',
-      weight: 5,
+      weight: 6,
     },
     {
       title: '🔒 Security',
       labels: ['security'],
+      bump: 'patch',
+      weight: 5,
+    },
+    {
+      title: '🌟 Highlights',
+      labels: ['highlight'],
       bump: 'patch',
       weight: 4,
     },
