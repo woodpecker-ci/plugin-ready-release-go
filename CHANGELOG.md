@@ -1,9 +1,10 @@
 # Changelog
 
-## [4.1.5](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.5) - 2026-11-28
+## [4.1.5](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.5) - 2026-11-30
 
 ### 📦️ Dependency
 
+- chore(deps): lock file maintenance [[#703](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/703)]
 - chore(deps): update dependency @types/node to v26.6.11 [[#699](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/699)]
 - chore(deps): update pnpm to v12.23.0 [[#700](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/700)]
 - chore(deps): lock file maintenance [[#698](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/698)]
