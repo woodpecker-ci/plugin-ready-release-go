@@ -1,6 +1,6 @@
 # Changelog
 
-## [4.1.5](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.5) - 2026-12-01
+## [4.1.5](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.5) - 2026-12-03
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -8,6 +8,7 @@
 
 ### 🐛 Bug Fixes
 
+- fix broken changelog handling [[#666](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/666)]
 - fix resolve config_file relative to the repository [[#664](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/664)]
 
 ### 📦️ Dependency
