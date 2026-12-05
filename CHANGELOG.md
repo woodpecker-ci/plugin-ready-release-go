@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.6](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.6) - 2026-12-05
+
+### 📦️ Dependency
+
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#705](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/705)]
+- chore(deps): update dependency prettier to v3.10.2 [[#704](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/704)]
+
 ## [4.1.5](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.5) - 2026-12-03
 
 ### ❤️ Thanks to all contributors! ❤️
