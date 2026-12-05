@@ -76,11 +76,11 @@ export function getChangeLogSection(
   forge: Forge,
   includeContributors: boolean,
 ) {
-  const defaultChangeType = config.user.changeTypes!.find((c) => c.default);
+  const changeTypes = [...(config.user.changeTypes ?? [])].sort((a, b) => (b.weight ?? 0) - (a.weight ?? 0));
+  const defaultChangeType = changeTypes.find((c) => c.default);
 
   const changeSections = changes.reduce((acc, change) => {
-    const changeType =
-      config.user.changeTypes!.find((c) => c.labels.some((l) => change.labels.includes(l))) ?? defaultChangeType;
+    const changeType = changeTypes.find((c) => c.labels.some((l) => change.labels.includes(l))) ?? defaultChangeType;
 
     if (!changeType) {
       return acc;
