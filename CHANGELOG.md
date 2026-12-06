@@ -1,9 +1,10 @@
 # Changelog
 
-## [4.1.6](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.6) - 2026-12-05
+## [4.1.6](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.6) - 2026-12-06
 
 ### 📦️ Dependency
 
+- chore(deps): update pre-commit hook rbubley/mirrors-prettier to v3.10.2 [[#707](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/707)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#705](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/705)]
 - chore(deps): update dependency prettier to v3.10.2 [[#704](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/704)]
 
