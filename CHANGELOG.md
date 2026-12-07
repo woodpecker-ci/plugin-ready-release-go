@@ -4,6 +4,7 @@
 
 ### 📦️ Dependency
 
+- chore(deps): lock file maintenance [[#710](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/710)]
 - chore(deps): update pnpm to v12.26.0 [[#708](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/708)]
 - chore(deps): update pre-commit hook rbubley/mirrors-prettier to v3.10.2 [[#707](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/707)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#705](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/705)]
