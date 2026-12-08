@@ -68,47 +68,62 @@ export default {
       title: '💥 Breaking changes',
       labels: ['breaking'],
       bump: 'major',
-      weight: 3,
+      weight: 6,
     },
     {
       title: '🔒 Security',
       labels: ['security'],
       bump: 'patch',
-      weight: 2,
+      weight: 5,
+    },
+    {
+      title: '🌟 Highlights',
+      labels: ['highlight'],
+      bump: 'patch',
+      weight: 4,
     },
     {
       title: '✨ Features',
       labels: ['feature', 'feature 🚀️'],
       bump: 'minor',
-      weight: 1,
+      weight: 3,
     },
     {
       title: '📈 Enhancement',
       labels: ['enhancement', 'refactor', 'enhancement 👆️'],
       bump: 'minor',
+      weight: 2,
     },
     {
       title: '🐛 Bug Fixes',
       labels: ['bug', 'bug 🐛️'],
       bump: 'patch',
+      weight: 1,
+    },
+    {
+      title: '🧪 Tests',
+      labels: ['tests'],
+      bump: 'patch',
+      weight: 0,
     },
     {
       title: '📚 Documentation',
       labels: ['docs', 'documentation', 'documentation 📖️'],
       bump: 'patch',
+      weight: -1,
     },
     {
       title: '📦️ Dependency',
       labels: ['dependency', 'dependencies'],
       bump: 'patch',
-      weight: -1,
+      weight: -2,
     },
     {
       title: 'Misc',
       labels: ['misc', 'chore 🧰'],
       bump: 'patch',
       default: true,
-      weight: -2,
+      weight: -3,
     },
   ],
   skipLabels: ['skip-release', 'skip-changelog', 'regression'],
@@ -116,6 +131,8 @@ export default {
   commentOnReleasedPullRequests: false,
 };
 ```
+
+When a PR has multiple matching labels, `changeTypes` are matched in descending `weight` order (the same order used to render changelog sections; entries without `weight` default to `0`).
 
 The plugin also supports executing custom hooks which can e.g. help to perform additional actions during a release (e.g. updating a helm chart's `appVersion` field):
 
