@@ -131,6 +131,8 @@ export default {
 };
 ```
 
+When a PR has multiple matching labels, `changeTypes` are matched in descending `weight` order (the same order used to render changelog sections; entries without `weight` default to `0`).
+
 The plugin also supports executing custom hooks which can e.g. help to perform additional actions during a release (e.g. updating a helm chart's `appVersion` field):
 
 ```ts
