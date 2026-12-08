@@ -1,6 +1,14 @@
 # Changelog
 
-## [4.1.6](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.6) - 2026-12-07
+## [4.2.0](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.0) - 2026-12-08
+
+### ❤️ Thanks to all contributors! ❤️
+
+@RainyMarks
+
+### 📈 Enhancement
+
+- Add highlight label and sort by weight for labels matching [[#702](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/702)]
 
 ### 📦️ Dependency
 
