@@ -1,5 +1,23 @@
 # Changelog
 
+## [4.2.0](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.0) - 2026-12-08
+
+### ❤️ Thanks to all contributors! ❤️
+
+@RainyMarks
+
+### 📈 Enhancement
+
+- Add highlight label and sort by weight for labels matching [[#702](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/702)]
+
+### 📦️ Dependency
+
+- chore(deps): lock file maintenance [[#710](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/710)]
+- chore(deps): update pnpm to v12.26.0 [[#708](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/708)]
+- chore(deps): update pre-commit hook rbubley/mirrors-prettier to v3.10.2 [[#707](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/707)]
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#705](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/705)]
+- chore(deps): update dependency prettier to v3.10.2 [[#704](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/704)]
+
 ## [4.1.5](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.1.5) - 2026-12-03
 
 ### ❤️ Thanks to all contributors! ❤️
