@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.1](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.1) - 2026-12-12
+
+### 📦️ Dependency
+
+- chore(deps): update dependency @types/shelljs to v0.10.1 [[#712](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/712)]
+- chore(deps): update dependency @types/node to v26.6.12 [[#711](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/711)]
+
 ## [4.2.0](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.0) - 2026-12-08
 
 ### ❤️ Thanks to all contributors! ❤️
