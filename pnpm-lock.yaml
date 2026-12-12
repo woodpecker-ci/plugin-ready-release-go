@@ -215,7 +215,7 @@ importers:
         version: 7.8.0
       '@types/shelljs':
         specifier: ^0.10.0
-        version: 0.10.0
+        version: 0.10.1
       '@vitest/ui':
         specifier: ^4.0.0
         version: 4.1.12(vitest@4.1.12)
@@ -600,8 +600,8 @@ packages:
   '@types/semver@7.8.0':
     resolution: {integrity: sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ==}
 
-  '@types/shelljs@0.10.0':
-    resolution: {integrity: sha512-OEfyhE5Ox+FeoHbhrEDwm0kXxntO6nsyMRCFvNsIBHPZu5rV1w2OjPcLclaC/IZ1TlzZPgbeMfwAZEi5N238yQ==}
+  '@types/shelljs@0.10.1':
+    resolution: {integrity: sha512-LcgJgQ+aiMFWajtJPfCPAwyJnDWq4q7sQ4e4TZ31YPctkRiohCq3l7K/yRdE/6x/5S1nc35582qVAnkdEUoU5g==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -1474,7 +1474,7 @@ snapshots:
 
   '@types/semver@7.8.0': {}
 
-  '@types/shelljs@0.10.0':
+  '@types/shelljs@0.10.1':
     dependencies:
       '@types/node': 26.6.12
       fast-glob: 3.3.3
