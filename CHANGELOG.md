@@ -4,6 +4,7 @@
 
 ### 📦️ Dependency
 
+- chore(deps): update dependency tsx to v4.23.16 [[#717](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/717)]
 - chore(deps): update dependency typescript to v7.1.2 [[#719](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/719)]
 - chore(deps): update dependency prettier to v3.10.3 [[#718](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/718)]
 - chore(deps): update pre-commit non-major [[#716](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/716)]
