@@ -1,9 +1,11 @@
 # Changelog
 
-## [4.2.1](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.1) - 2026-12-12
+## [4.2.1](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.1) - 2026-12-19
 
 ### 📦️ Dependency
 
+- chore(deps): update dependency typescript to v7.1.2 [[#719](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/719)]
+- chore(deps): update dependency prettier to v3.10.3 [[#718](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/718)]
 - chore(deps): update pre-commit non-major [[#716](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/716)]
 - chore(deps): update pnpm to v12.29.0 [[#715](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/715)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.2.0 [[#714](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/714)]
