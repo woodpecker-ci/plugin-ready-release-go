@@ -1,5 +1,21 @@
 # Changelog
 
+## [4.2.1](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.1) - 2026-12-19
+
+### 📦️ Dependency
+
+- chore(deps): update pre-commit non-major [[#721](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/721)]
+- chore(deps): update pnpm to v12.30.1 [[#720](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/720)]
+- chore(deps): update dependency tsx to v4.23.16 [[#717](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/717)]
+- chore(deps): update dependency typescript to v7.1.2 [[#719](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/719)]
+- chore(deps): update dependency prettier to v3.10.3 [[#718](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/718)]
+- chore(deps): update pre-commit non-major [[#716](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/716)]
+- chore(deps): update pnpm to v12.29.0 [[#715](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/715)]
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.2.0 [[#714](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/714)]
+- chore(deps): update dependency simple-git to v4.3.0 [[#709](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/709)]
+- chore(deps): update dependency @types/shelljs to v0.10.1 [[#712](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/712)]
+- chore(deps): update dependency @types/node to v26.6.12 [[#711](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/711)]
+
 ## [4.2.0](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.0) - 2026-12-08
 
 ### ❤️ Thanks to all contributors! ❤️
