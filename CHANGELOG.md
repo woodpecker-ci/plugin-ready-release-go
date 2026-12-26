@@ -1,9 +1,10 @@
 # Changelog
 
-## [4.2.1](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.1) - 2026-12-19
+## [4.2.1](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.1) - 2026-12-26
 
 ### 📦️ Dependency
 
+- chore(deps): update pnpm to v12.31.0 [[#722](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/722)]
 - chore(deps): update pre-commit non-major [[#721](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/721)]
 - chore(deps): update pnpm to v12.30.1 [[#720](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/720)]
 - chore(deps): update dependency tsx to v4.23.16 [[#717](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/717)]
