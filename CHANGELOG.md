@@ -1,9 +1,11 @@
 # Changelog
 
-## [4.2.1](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.1) - 2026-12-28
+## [4.2.1](https://github.com/woodpecker-ci/plugin-ready-release-go/releases/tag/4.2.1) - 2027-01-02
 
 ### 📦️ Dependency
 
+- chore(deps): update pre-commit hook hadolint/hadolint to v2.20.0 [[#725](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/725)]
+- chore(deps): update dependency tsx to v4.23.18 [[#724](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/724)]
 - chore(deps): lock file maintenance [[#723](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/723)]
 - chore(deps): update pnpm to v12.31.0 [[#722](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/722)]
 - chore(deps): update pre-commit non-major [[#721](https://github.com/woodpecker-ci/plugin-ready-release-go/pull/721)]
